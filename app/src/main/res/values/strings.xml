@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">WearR</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="hello_world">From the Square world,\nHello, %1$s!</string>
+    <string name="izb">Избранное</string>
+    <string name="obs">Обсуждения</string>
+    <string name="comments_button_description">Кнопка комментариев</string>
+    <string name="em">E-mail</string>
+    <string name="em2">you@example.com</string>
+    <string name="pass">Пароль</string>
+    <string name="pass2">Ваш пароль</string>
+    <string name="vhod">Войти</string>
+    <string name="Lucifer">Lucifer</string>
+    <string name="TheWitcher">The Witcher</string>
+    <string name="LOST">LOST</string>
+    <string name="Magicans">The Magicans</string>
+</resources>
